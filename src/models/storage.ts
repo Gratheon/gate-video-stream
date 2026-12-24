@@ -3,7 +3,6 @@ import * as fs from "fs";
 import * as crypto from "crypto";
 
 import config from "../config/index";
-
 import { logger } from "../logger";
 import { recordDbQuery } from "../metrics";
 
